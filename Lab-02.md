@@ -3,7 +3,7 @@ and creating visualization plots. For the visualization plots, we were to create
 
 In the first section of the lab, we learned what modulo(%) does for you in a function, which returns the remainder of the division problem. We created a function to indicate when a number is even and when it's odd, as well as made sure it would justify that if you type letters, it will tell you to enter a number. Code example 
 
-'''
+'''python
 
 def oddeven(n):
   if type(n) != int: #!= means not equal too
