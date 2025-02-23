@@ -86,7 +86,7 @@ ax.set_rticks([0.25, .5, .75,1])  # Less radial ticks
 ax.grid(True)
 ```
 
-This next section was to learn how to display an image using matplotlib. Using **!wegt** to download the file, it is a Linux command, and then using _image.imread(image name)_ to display the image; you can also do it with Google, where you have to import a module for Google colab which is _from google.colab import files_ then you have to _upload = files.upload()_ so you can choose a file or import a downloaded image from Google. In order to show any image, you must print it as well; that is where you create a variable(X) for your _X= image.imread(file name)_ to make it easier to print. Here is one way the code can look:
+This next section was to learn how to display an image using matplotlib. Using **!wegt** to download the file, it is a Linux command, and then using _image.imread(image name)_ to display the image; you can also do it with Google, where you have to import a module for Google colab, which is _from google.colab import files_ then you have to _upload = files.upload()_ so you can choose a file or import a downloaded image from Google. To show any image, you must print it, and you can do that with _plt.imshow()_; that is where you create a variable(X) for your _image.imread(file name)_ to make it easier to print. Here is one way the code can look:
 ```python
 
 from google.colab import files
