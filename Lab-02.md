@@ -3,7 +3,7 @@ and creating visualization plots. For the visualization plots, we were to create
 
 In the first section of the lab, we learned what modulo(%) does for you in a function, which returns the remainder of the division problem. We created a function to indicate when a number is even and when it's odd, as well as made sure it would justify that if you type letters, it will tell you to enter a number. Code example 
 
-'''python
+```python
 
 def oddeven(n):
   if type(n) != int: #!= means not equal too
@@ -16,11 +16,11 @@ def oddeven(n):
 oddeven(5)
 oddeven(4)
 oddeven('h')
-'''
+```
 
 In the next section, you were given data in a file and needed to be able to plot it. In the data, we needed to download the data, which we used **wget**, and then we needed the code to read the data, so we used **np.loadtxt**, which takes it in and then assign a variable for the data. The data has two columns, so we set the first one to be the temperature and the second column to be the magnitude in the code that will be shown. We then created a plot with certain x and y ranges on the graph, inverted x-axis, and y-axis, as well as created labels for specific points of the graph. We added alpha into our main plt.plot to control how clearly you can see the stars more individually than when running it; you can adjust the alpha number from 0-1. After creating this graph, we created another one using the same features, just with the scatter plot method, which is _plt.scatter(x,y,c=color)_ We did our color by the temperature of the star. Here is our example for the first graph: 
 
-'''python
+```python
 
 star_data = np.loadtxt('stars.txt')
 # set the first column equal to temp in Kelvin
@@ -64,10 +64,11 @@ plt.text(10500,15,'White Dwarfs')
 # the sequence around T=5000 and magnitude=0 are giants
 # Add a label to show where the giants are using plt.text()
 plt.text(5000,0,' Giants')
-'''
+```
 
 In the following section, we were given an example of how to create a polar plot we just needed to fill in, creating an array of radial values and angles. For the next example, we were given half the code to create a polar plot of the sine and cosine of theta with some of the code being there; I just made r be sin*theta and r2 be cosine*theta having the plot be in polar it needs to have subplot_kw = {'projection':'polar'} this create the graph to be polar. Here is the code for this example:
-'''python 
+
+```python 
 # let theta range from zero to 2 pi, with 200 steps
 
 theta = np.linspace(0,2*np.pi,200)
@@ -83,21 +84,22 @@ ax.plot(theta,r2)
 
 ax.set_rticks([0.25, .5, .75,1])  # Less radial ticks
 ax.grid(True)
-'''
+```
 
 This next section was to learn how to display an image using matplotlib. Using **!wegt** to download the file, it is a Linux command, and then using _image.imread(image name)_ to display the image; you can also do it with Google, where you have to import a module for Google colab which is _from google.colab import files_ then you have to _upload = files.upload()_ so you can choose a file or import a downloaded image from Google. In order to show any image, you must print it as well; that is where you create a variable(X) for your _X= image.imread(file name)_ to make it easier to print. Here is one way the code can look:
-'''python
+```python
 
 from google.colab import files
 uploaded = files.upload() #import a file downloaded from your computer
 
 myimagae= image.imread('cute future puppy.jpeg')
 plt.imshow(myimagae)
-'''
+```
 
 For the next two sections in the lab, we were to fill in some parts of the code to create a line of best fit and a histogram. In the line of best fit, one of the most important lines in the code is using _np.polyfit_; it is what creates the line of best fit itself. The histogram code was also given as a filling in some of the code; we were introduced to _np.random.normal()_, which generates a random normal distribution in this code, we are generating 1500 and creating it into a histogram which to do so you must have _plt.hist()_. For the histogram, we added visual lines to see the average of the numbers and two other dotted lines of the average + standard deviation and average - standard deviation. 
 This is the code to creating the line of best fit:
-'''python
+
+```python
 data = np.loadtxt('millikan.txt')
 
 #set the first column equal to frequency(Hz)
@@ -116,9 +118,9 @@ plt.plot(xline,yline,'r')
 
 print(f'planck constant = {c[0] * 1.6*10**(-19)}')
 print(f'work function = {c[1]}')
-'''
+```
 And this is the histogram:
-'''python
+```python
 plt.figure(figsize=(8,6))
 
 gauss_values = np.random.normal(size=1500)
@@ -140,11 +142,11 @@ plt.axvline(np.mean(gauss_values)-np.std(gauss_values),color='red',linestyle='--
 # once your figure is set, try increasing the sample size
 # what happens to the mean and std as the sample size increases?
 print('As the sample size increases the mean and std being to get closer to the normal distribution ')
-'''
+```
 
 The last three sections teach you how to create different kinds of plots, such as Multipanel plotting and 3D plotting, and then create a plot of your interest. Creating a Mutipanel plot is very easy; you use _plt.subplot(nrow,ncol,nplot)_, which displaces where the graph will be located when looking at it, meaning there could be a total of two rows and two columns, meaning that it's 2x2, which it can only contain four graphs and you can set up the plt.plot how you would set up every other.
 This is the code example for a multipanel plot:
-'''python
+```python
 theta = np.linspace(0,2*np.pi,100)
 
 plt.subplots_adjust(wspace=0.5, hspace=0.5)
@@ -169,9 +171,9 @@ plt.plot(theta,np.sin(theta),'b')
 plt.plot(theta,np.cos(theta),'r')
 plt.plot(theta,np.tan(theta),'g')
 plt.title('all three functions') 
-'''
+```
 Creating a 3D plot, you must have _plt.axes(projection ='3d')_ so that it creates and the plt.axes is how it's trying to place its axes so when putting the projection 3d its having the graph create its axes in 3d format. This is the code to create a swirl in 3d:
-'''python
+```python
 fig = plt.figure()
 
 # keeping the projection = 3d
@@ -184,9 +186,9 @@ plt.plot(x,y,time)
 
 # add your title here!
 plt.title('3D image of a swirly slide ')
-'''
+```
 This last one was a plot of my choice, I saw on matplotlib website different patterns, and one that caught my eye was creating a Delaunay triangulation, i thought it looked cool so I replicated the code:
-'''python
+```python
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -215,4 +217,4 @@ fig1, ax1 = plt.subplots()
 ax1.set_aspect('equal')
 ax1.triplot(triang, 'yo-', lw=2)
 ax1.set_title('triplot of Delaunay triangulation')
-'''   
+```   
