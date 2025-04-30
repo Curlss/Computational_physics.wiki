@@ -1,6 +1,6 @@
 The purpose of this lab was to teach us how to do numerical integration so that we could write code to use the trapezoid method of integration.  Then, we wanted to use this to create and run a Monte Carlo integrator that would predict the half-circle area and show the sampled spots.  We would be able to understand half-circle area and gaussian distribution through this study.
 
-We have to code a simple integrator for this lab so that we can test it against analytical data and a science library.  This tells us about a statistical integration approach and helps us understand it better.  We learned how to use these methods and why they work. We also learned how their errors behave and why one way might be better than another.
+In the lab, we need to write code for a simple  integrator so that we can test against scientific data and a library of data.   We now know more about a statistical integration method and can better understand it.  These methods work, and we learned how to use them.  We also learned how their mistakes work and why one way will be better than another.
 
 ## **The Lab**
 
