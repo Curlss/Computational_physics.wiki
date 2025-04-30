@@ -2,7 +2,7 @@ The purpose of this lab was to teach us how to do numerical integration so that 
 
 In the lab, we need to write code for a simple  integrator so that we can test against scientific data and a library of data.   We now know more about a statistical integration method and can better understand it.  These methods work, and we learned how to use them.  We also learned how their mistakes work and why one way will be better than another.
 
-## **The Lab**
+## **Lab**
 
 We wrote a function to use the trapezoid integration method. It ran over each set of x_i and x_i+1 to find the area of the trapezoid with heights y_i and y_i+1 and add them up.  This set up a simple integrator that could be used for many things, which we then used in later parts of this lab.
 ```Python
