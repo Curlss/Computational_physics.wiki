@@ -2,7 +2,7 @@ The goal of this lab was to learn more about the Fourier transform.  We also wan
 
 Since this lab was based on the Fourier transform, we wanted to make some Fourier transforms by adding up the cosine and sin functions.  We did this to get the Fourier transform of the total wave, which we then used to figure out what the results meant.  We learned about the Fourier transform in this lab by adding up three cosine functions and then using FFT and inverse FFT to figure out its frequency components.  We were able to show how different frequency components and phase relationships work together in the time domain in this lab. We were also able to show how to decompose a signal into its constituent parts, find its peaks, and rebuild it without any loss.  We could also see how fourier spectra can be used to find pitch and sound, as well as the name of an instrument.  Lastly, we used what we had learned to make scripts that could be used again and again to load data, make plots, do spectral analysis, and filter out noise. These scripts were based on what we had done in the lab before.
 
-### The Lab
+### Lab
 
 We had to add up the cosine functions in the first part of this lab so that we could use them in the fourier transform.  To do this, we had to make a 100-point time array t that ran from 0 to 4 s and then set up three cosines with amplitudes A = [0.5, 1.0, 0.75], angular frequencies ω = [π, 2π, 4π], and phase shifts  ϕ = [π/2, π, 3π/2].
 ```Python 
